@@ -48,14 +48,16 @@ export default function Navbar() {
 
           {/* Logo */}
           <div className="flex-1 lg:flex-none flex justify-center lg:justify-start">
-            <Image
-              src="/khushaal-logo.png"
-              alt="Khushaal Shah Amar Nath Jewellers"
-              width={120}
-              height={120}
-              className="object-contain w-[120px] h-[120px]"
-              priority
-            />
+            <div className="w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-white p-2 flex items-center justify-center shadow-sm">
+              <Image
+                src="/khushaal-logo.png"
+                alt="Khushaal Shah Amar Nath Jewellers"
+                width={120}
+                height={120}
+                className="object-contain w-full h-full"
+                priority
+              />
+            </div>
           </div>
 
           {/* Search Bar (Desktop Only) */}
