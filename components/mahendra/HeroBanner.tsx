@@ -16,18 +16,18 @@ const slides: Slide[] = [
   {
     id: 1,
     image: 'https://i.pinimg.com/736x/33/11/7f/33117f48e9b48defc084490b00381c75.jpg',
-    title: 'Timeless Elegance',
-    subtitle: 'Discover Our Signature Collection',
-    cta1: 'Shop Now',
-    cta2: 'Learn More',
+    title: 'Heritage Jewelry',
+    subtitle: '100+ Years of Craftsmanship Excellence',
+    cta1: 'Explore Collections',
+    cta2: 'Visit Us',
   },
   {
     id: 2,
     image: 'https://i.pinimg.com/736x/6f/cb/f6/6fcbf69655a712000a1421c5f4f1779d.jpg',
-    title: 'Luxe by Design',
-    subtitle: 'Crafted for Those Who Know',
-    cta1: 'Explore',
-    cta2: 'View Collection',
+    title: 'Bespoke Designs',
+    subtitle: 'Custom Creations for Your Special Moments',
+    cta1: 'Design Your Own',
+    cta2: 'Gallery',
   },
 ];
 

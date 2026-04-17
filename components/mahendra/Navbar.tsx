@@ -18,17 +18,18 @@ export default function Navbar() {
     };
   }, [isDrawerOpen]);
 
-  const categories = ['NECKLACES', 'RINGS', 'BANGLES', 'EARRINGS', 'BRACELETS'];
+  const categories = ['COLLECTIONS', 'RINGS', 'NECKLACES', 'BANGLES', 'ABOUT'];
+  const instaHandle = 'ksanjewellers';
 
   return (
     <>
       {/* Row 1: Utility Bar */}
       <div className="hidden lg:block bg-charcoal text-white px-6 py-2 text-xs tracking-wider">
         <div className="w-full flex justify-between items-center">
-          <span>Free Shipping on Orders Above ₹50,000</span>
+          <span>100+ Years of Jewelry Excellence Since 1923</span>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-gold transition-colors">TRACK ORDER</a>
-            <a href="#" className="hover:text-gold transition-colors">RETURNS</a>
+            <a href="#" className="hover:text-gold transition-colors">VISIT US</a>
+            <a href="#" className="hover:text-gold transition-colors">CUSTOM DESIGNS</a>
             <a href="#" className="hover:text-gold transition-colors">CONTACT</a>
           </div>
         </div>
@@ -48,8 +49,8 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex-1 lg:flex-none flex justify-center lg:justify-start">
             <Image
-              src="/pastel-logo.png"
-              alt="Mahendra Jewellery"
+              src="/khushaal-logo.png"
+              alt="Khushaal Shah Amar Nath Jewellers"
               width={120}
               height={120}
               className="object-contain w-[120px] h-[120px]"

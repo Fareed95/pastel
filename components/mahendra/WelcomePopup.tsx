@@ -54,10 +54,10 @@ export default function WelcomePopup() {
         {/* Content */}
         <div className="text-center p-6">
           <h3 className="font-cormorant text-2xl font-bold text-charcoal mb-2">
-            Welcome to Pastel Pearls
+            Welcome to Khushaal Shah
           </h3>
           <p className="text-sm text-gray-600 mb-4">
-            Get 15% off your first order with code <span className="font-bold text-gold">WELCOME15</span>
+            Explore our heritage collection. Special offers on custom designs available now!
           </p>
 
           {/* Email Input */}
@@ -69,7 +69,7 @@ export default function WelcomePopup() {
 
           {/* CTA Button */}
           <button className="w-full bg-gold text-white font-dm-sans font-semibold py-2 rounded-md hover:bg-opacity-90 transition-opacity">
-            Claim Offer
+            Get Updates
           </button>
         </div>
       </div>

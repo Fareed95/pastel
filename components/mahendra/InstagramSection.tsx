@@ -8,14 +8,14 @@ export default function InstagramSection() {
         <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
           {/* Image */}
           <a
-            href="https://www.instagram.com/pastel_pearls_jewellery/?hl=en"
+            href="https://www.instagram.com/ksanjewellers/?hl=en"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full lg:w-1/2 relative aspect-square rounded-lg overflow-hidden group"
           >
             <Image
-              src="/instagram-satyam.jpg"
-              alt="Pastel Pearls Instagram"
+              src="/khushaal-instagram.jpg"
+              alt="Khushaal Shah Amar Nath Jewellers Instagram"
               fill
               className="object-cover group-hover:scale-105 transition-transform duration-500"
             />
@@ -27,22 +27,22 @@ export default function InstagramSection() {
           {/* Text */}
           <div className="w-full lg:w-1/2 text-center lg:text-left">
             <p className="font-dm-sans text-xs text-gold uppercase tracking-[0.3em] font-semibold mb-4">
-              Social
+              Follow Our Journey
             </p>
             <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-charcoal mb-6 tracking-wider">
-              View Our Instagram
+              See Our Creations
             </h2>
             <p className="font-dm-sans text-gray-500 text-sm lg:text-base leading-relaxed mb-8">
-              Follow us for the latest collections, behind-the-scenes craftsmanship, and exclusive offers.
+              Explore our latest collections, heritage pieces, and custom designs on Instagram. See the artistry behind 100+ years of jewelry excellence.
             </p>
             <a
-              href="https://www.instagram.com/pastel_pearls_jewellery/?hl=en"
+              href="https://www.instagram.com/ksanjewellers/?hl=en"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-charcoal text-white font-dm-sans font-semibold px-8 py-3 rounded-full hover:bg-gold transition-colors duration-300"
             >
               <Instagram size={18} />
-              @pastel_pearls_jewellery
+              @ksanjewellers
             </a>
           </div>
         </div>

@@ -16,13 +16,13 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Pastel Pearls - Luxury Jewelry in Chembur, Mumbai',
-  description: 'Discover exquisite luxury jewelry at Pastel Pearls in Chembur. Premium diamonds, gold, and gemstone collections.',
+  title: 'Khushaal Shah Amar Nath Jewellers - Luxury Jewelry Since 1923',
+  description: 'Experience 100+ years of jewelry craftsmanship. Khushaal Shah Amar Nath Jewellers offers premium gold, diamonds, and gemstone collections in Jain Bazaar, Gandhi Nagar.',
   generator: 'v0.app',
   icons: {
-    icon: '/pastel-logo.png',
-    shortcut: '/pastel-logo.png',
-    apple: '/pastel-logo.png',
+    icon: '/khushaal-logo.png',
+    shortcut: '/khushaal-logo.png',
+    apple: '/khushaal-logo.png',
   },
 }
 

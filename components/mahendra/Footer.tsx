@@ -11,15 +11,15 @@ export default function Footer() {
           <div>
             <div className="mb-4">
               <Image
-                src="/pastel-logo.png"
-                alt="Pastel Pearls"
+                src="/khushaal-logo.png"
+                alt="Khushaal Shah Amar Nath Jewellers"
                 width={180}
                 height={180}
                 className="object-contain"
               />
             </div>
             <p className="text-gray-300 font-dm-sans text-sm leading-relaxed">
-              Crafting luxury jewelry with certified diamonds and ethical sourcing since 1995. Your trusted jewelry partner in Mumbai.
+              A family-owned legacy since 1923, offering exquisite jewelry crafted with precision and trust. Located in Jain Bazaar, Gandhi Nagar.
             </p>
           </div>
 
@@ -117,14 +117,14 @@ export default function Footer() {
           <div className="flex flex-col lg:flex-row items-center justify-between gap-4">
             {/* Copyright */}
             <p className="text-gray-400 font-dm-sans text-xs text-center lg:text-left">
-              © 2024 Pastel Pearls. All rights reserved.
+              © 2024 Khushaal Shah Amar Nath Jewellers. All rights reserved.
             </p>
 
             {/* Made with Love */}
             <div className="flex items-center gap-2 text-gray-400 font-dm-sans text-xs">
               Made with
               <Heart size={14} className="fill-gold text-gold" />
-              in Chembur
+              in Jain Bazaar, Gandhi Nagar
             </div>
 
             {/* Social Links */}
